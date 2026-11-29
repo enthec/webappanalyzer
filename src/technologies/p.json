@@ -7940,9 +7940,15 @@
     "cats": [
       6
     ],
+    "cookies": {
+      "csrf_token_company_site": ""
+    },
     "description": "Prom is a marketplace system from Ukraine that provides an online platform for businesses and consumers to buy and sell goods.",
     "icon": "Prom.svg",
     "saas": true,
+    "scriptSrc": [
+      "//my\\.prom\\.ua/cloud-cgi/static/"
+    ],
     "scripts": [
       "tracker\\.prom\\.ua"
     ],
