@@ -4002,6 +4002,35 @@
     "icon": "Dropbox.svg",
     "website": "https://www.dropbox.com"
   },
+  "Dropify": {
+    "cats": [
+      6
+    ],
+    "description": "Dropify is a hosted ecommerce platform for cash-on-delivery stores, mainly in North Africa and the Middle East.",
+    "headers": {
+      "X-Powered-By": "^Dropify$"
+    },
+    "icon": "Dropify.svg",
+    "implies": [
+      "Next.js"
+    ],
+    "js": {
+      "Dropify.store": ""
+    },
+    "meta": {
+      "generator": "^Dropify$"
+    },
+    "pricing": [
+      "low",
+      "payg",
+      "recurring"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "[/.]static-content-dropify\\.com/"
+    ],
+    "website": "https://dropify.shop"
+  },
   "DropInBlog": {
     "cats": [
       11
