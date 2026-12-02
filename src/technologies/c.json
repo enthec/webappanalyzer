@@ -1505,6 +1505,18 @@
     ],
     "website": "https://www.carts.guru"
   },
+  "Cartsome": {
+    "cats": [
+      6
+    ],
+    "description": "Cartsome is a software-as-a-service ecommerce platform for running online shops.",
+    "icon": "Cartsome.svg",
+    "meta": {
+      "generator": "^Cartsome$"
+    },
+    "saas": true,
+    "website": "https://cartsome.com"
+  },
   "CartStack": {
     "cats": [
       98
