@@ -508,18 +508,22 @@
       "maho_session": ""
     },
     "description": "Maho is a modern, open-source ecommerce platform forked from OpenMage, offering enhanced developer experience while maintaining Magento 1 compatibility.",
+    "dom": {
+      "script[data-maho-script], script[data-maho-nodefer]": {
+        "exists": ""
+      }
+    },
     "icon": "Maho.svg",
     "implies": [
-      "MySQL",
       "PHP"
     ],
+    "js": {
+      "mahoFetch": "",
+      "mahoOnReady": ""
+    },
     "scriptSrc": [
-      "js/maho-autocomplete\\.js",
-      "js/maho-captcha\\.js",
-      "js/maho-dialog\\.js",
-      "js/maho-load-on-intent\\.js",
-      "js/maho-passkey-tools\\.js",
-      "js/maho-tree\\.js"
+      "/mahominify/",
+      "/js/maho-(?:autocomplete|captcha|dialog|load-on-intent|passkey-tools|social-login|tree)[.-]"
     ],
     "website": "https://mahocommerce.com"
   },
