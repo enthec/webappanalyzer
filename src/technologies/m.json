@@ -4426,6 +4426,25 @@
     ],
     "website": "https://milvus.com.br"
   },
+  "Mimetic": {
+    "cats": [
+      10,
+      74
+    ],
+    "description": "Mimetic is a conversion rate optimisation tool that audits websites and Shopify stores, monitors analytics and runs A/B tests.",
+    "dom": {
+      "script": {
+        "text": "\"apiClientId\":352621854721,"
+      }
+    },
+    "icon": "Mimetic.png",
+    "pricing": [
+      "freemium",
+      "recurring"
+    ],
+    "saas": true,
+    "website": "https://trymimetic.com"
+  },
   "Mimiran": {
     "cats": [
       53
