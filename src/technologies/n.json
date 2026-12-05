@@ -500,6 +500,21 @@
     ],
     "website": "https://navu.co"
   },
+  "NBrain": {
+    "cats": [
+      18
+    ],
+    "description": "NBrain is an enterprise AI, e-invoicing compliance (ZATCA, Egypt ETA, UAE PINT-AE), and clinical imaging web application platform.",
+    "headers": {
+      "X-Powered-By": "^NBrain(?: Engine)?(?:/([\\d.]+))?\\;version:\\1"
+    },
+    "meta": {
+      "generator": "^NBrain(?: Engine)?(?: ([\\d.]+))?\\;version:\\1"
+    },
+    "oss": true,
+    "saas": true,
+    "website": "https://nbra.in"
+  },
   "Neat A/B testing": {
     "cats": [
       74,
