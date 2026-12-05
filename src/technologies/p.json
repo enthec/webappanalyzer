@@ -1966,7 +1966,7 @@
       "pdfjsLib.version": "^(.+)$\\;version:\\1"
     },
     "url": [
-      "/web/viewer\\.html?file=[^&]\\.pdf"
+      "/web/viewer\\.html\\?file=[^&]*\\.pdf"
     ],
     "website": "https://mozilla.github.io/pdf.js/"
   },
