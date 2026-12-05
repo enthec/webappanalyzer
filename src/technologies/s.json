@@ -1508,7 +1508,7 @@
     "description": "Schedule Engine is a customer support solution built for contractors.",
     "icon": "Schedule Engine.svg",
     "scriptSrc": [
-      "webchat.scheduleengine.net"
+      "webchat\\.scheduleengine\\.net"
     ],
     "website": "https://www.scheduleengine.com/"
   },
@@ -1674,7 +1674,7 @@
       "Process.UserData": ""
     },
     "scriptSrc": [
-      "cdn.cxc.scorpion.direct"
+      "cdn\\.cxc\\.scorpion\\.direct"
     ],
     "website": "https://www.scorpion.co/"
   },
@@ -9508,7 +9508,7 @@
       "d1fc8wv8zag5ca\\.cloudfront\\.net/.+/sp\\.js",
       "cdn\\.jsdelivr\\.net/gh/snowplow/sp-js-assets@(?:.+)/sp\\.js",
       "cdnjs\\.cloudflare\\.com/ajax/libs/snowplow/(?:.+)/sp.*\\.js",
-      "unpkg.com/@snowplow/javascript-tracker@(?:.+)/dist/sp.*\\.js",
+      "unpkg\\.com/@snowplow/javascript-tracker@(?:.+)/dist/sp.*\\.js",
       "cdn\\.jsdelivr\\.net/npm/@snowplow/javascript-tracker@(?:.+)/dist/sp\\.js"
     ],
     "website": "https://snowplowanalytics.com"
@@ -14581,7 +14581,7 @@
     ],
     "scripts": [
       "\\.supabase\\.co/",
-      "cdn\\.jsdelivr.net/npm/@supabase",
+      "cdn\\.jsdelivr\\.net/npm/@supabase",
       "unpkg\\.com/@supabase"
     ],
     "website": "https://supabase.com"
