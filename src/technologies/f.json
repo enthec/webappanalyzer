@@ -5037,7 +5037,7 @@
     ],
     "website": "https://friendlycaptcha.com",
     "xhr": [
-      "api.friendlycaptcha.com"
+      "(?:^|\\.)api\\.friendlycaptcha\\.com$"
     ]
   },
   "Frill": {

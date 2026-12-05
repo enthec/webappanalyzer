@@ -3100,7 +3100,7 @@
     ],
     "saas": true,
     "scriptSrc": [
-      "cdn.getblueshift.com/"
+      "cdn\\.getblueshift\\.com/"
     ],
     "website": "https://blueshift.com"
   },
