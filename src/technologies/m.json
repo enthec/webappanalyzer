@@ -1775,7 +1775,7 @@
     },
     "oss": true,
     "scripts": [
-      "\\.marko(\\.js)?"
+      "\\.marko\\b"
     ],
     "website": "https://markojs.com"
   },
