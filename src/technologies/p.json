@@ -8692,8 +8692,10 @@
     ],
     "description": "PublishPress Blocks is a Gutenberg Blocks page builder plugin that adds extra functionality to the WordPress Block Editor.",
     "dom": {
-      "link[href*='/wp-content/plugins/advanced-gutenberg/assets/css/blocks.css?ver=([\\d\\.]+))?\\;version:\\1']": {
-        "exists": ""
+      "link[href*='/wp-content/plugins/advanced-gutenberg/']": {
+        "attributes": {
+          "href": "/wp-content/plugins/advanced-gutenberg/(?:.+\\?ver=([\\d.]+))?\\;version:\\1"
+        }
       }
     },
     "html": [
