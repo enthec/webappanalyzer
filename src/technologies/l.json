@@ -1274,6 +1274,23 @@
     ],
     "website": "https://www.legalmonster.com"
   },
+  "Lemmy": {
+    "cats": [
+      2
+    ],
+    "cpe": "cpe:2.3:a:join-lemmy:lemmy:*:*:*:*:*:*:*:*",
+    "description": "Lemmy is a free, open-source link aggregator and discussion platform that federates with other servers over ActivityPub.",
+    "dom": [
+      "a.nav-link[href='https://join-lemmy.org/donate']"
+    ],
+    "icon": "Lemmy.svg",
+    "js": {
+      "isoData.lemmy_external_host": "",
+      "isoData.site_res.version": "^([\\d.]+)\\;version:\\1"
+    },
+    "oss": true,
+    "website": "https://join-lemmy.org"
+  },
   "Lemon Squeezy": {
     "cats": [
       41
