@@ -449,7 +449,7 @@
     ],
     "description": "Odoo eCommerce is the online store module of the Odoo business management software.",
     "dom": [
-      ".o_wsale_my_cart, .oe_website_sale, .o_wsale_products_page"
+      "a[href*='/shop/cart'] .my_cart_quantity"
     ],
     "icon": "Odoo.svg",
     "implies": [
