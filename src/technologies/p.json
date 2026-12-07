@@ -7460,6 +7460,22 @@
     ],
     "website": "https://www.privasee.io"
   },
+  "PrivateBin": {
+    "cats": [
+      19
+    ],
+    "cpe": "cpe:2.3:a:privatebin:privatebin:*:*:*:*:*:*:*:*",
+    "description": "PrivateBin is a free, open-source pastebin in which the server has zero knowledge of the pasted data, which is encrypted and decrypted in the browser.",
+    "dom": [
+      "a[href*='github.com/PrivateBin/PrivateBin']"
+    ],
+    "icon": "PrivateBin.svg",
+    "oss": true,
+    "scriptSrc": [
+      "js/privatebin\\.js\\?([\\d.]+)\\;version:\\1"
+    ],
+    "website": "https://privatebin.info"
+  },
   "Prive": {
     "cats": [
       41
