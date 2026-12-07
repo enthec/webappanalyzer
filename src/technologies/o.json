@@ -2383,7 +2383,7 @@
       "poa"
     ],
     "scriptSrc": [
-      "\\.episerver.net/"
+      "\\.episerver\\.net/"
     ],
     "website": "https://www.optimizely.com/products/content/"
   },

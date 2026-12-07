@@ -4283,7 +4283,7 @@
     ],
     "saas": true,
     "scriptSrc": [
-      "\\.tinybird.co/js/index\\.js"
+      "\\.tinybird\\.co/js/index\\.js"
     ],
     "website": "https://www.tinybird.co/"
   },
