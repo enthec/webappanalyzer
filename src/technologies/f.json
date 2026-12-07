@@ -236,6 +236,25 @@
     "saas": true,
     "website": "https://www.faire.com"
   },
+  "FalakCart": {
+    "cats": [
+      6
+    ],
+    "cookies": {
+      "falakcart-session": ""
+    },
+    "description": "FalakCart is an ecommerce platform for creating and hosting online stores, primarily serving merchants in Saudi Arabia and the Gulf region.",
+    "dom": [
+      "falak-maintenance-alert",
+      "[data-falak-part]"
+    ],
+    "icon": "FalakCart.svg",
+    "meta": {
+      "generator": "^FalakCart$"
+    },
+    "saas": true,
+    "website": "https://falakcart.com"
+  },
   "FalguniThemes Nisarg": {
     "cats": [
       80
