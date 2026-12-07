@@ -2363,6 +2363,9 @@
     "cats": [
       6
     ],
+    "cookies": {
+      "HOROSHOP_PHPSESSID": ""
+    },
     "description": "Horoshop is an all-in-one platform designed to support launching and managing online stores tailored for businesses in  Ukraine.",
     "js": {
       "Horoshop.Widgets": "",
