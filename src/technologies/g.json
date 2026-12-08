@@ -401,6 +401,33 @@
     ],
     "website": "https://gempages.net"
   },
+  "General Translation": {
+    "cats": [
+      59,
+      89
+    ],
+    "cookies": {
+      "generaltranslation.enable-i18n": "",
+      "generaltranslation.locale": "",
+      "generaltranslation.locale-routing-enabled": "",
+      "generaltranslation.referrer-locale": ""
+    },
+    "description": "General Translation is an internationalization platform with open-source i18n libraries for React, Next.js and Vue and an AI translation service.",
+    "headers": {
+      "x-generaltranslation-locale": ""
+    },
+    "icon": "GeneralTranslation.svg",
+    "js": {
+      "__generaltranslation": ""
+    },
+    "oss": true,
+    "pricing": [
+      "freemium",
+      "recurring"
+    ],
+    "saas": true,
+    "website": "https://generaltranslation.com"
+  },
   "GenerateBlocks": {
     "cats": [
       87,
