@@ -2352,23 +2352,26 @@
     "cats": [
       66
     ],
-    "description": "NoStyle CSS is a lightweight, utility-first CSS framework with zero JavaScript.",
-    "icon": "NoStyleCSS.svg",
-    "website": "https://fvrvz.github.io/nostyle-css",
-    "oss": true,
     "css": [
-      "--ns-framework:\\s*[\"']nostyle-css[\"']",
-      "--ns-primary:\\s*#0c6cf2"
+      "--ns-framework:\\s*[\"']nostyle-css[\"']"
     ],
-    "meta": {
-      "css-framework": "NoStyle CSS(?:\\s+v?([\\d.]+))?\\;version:\\1"
+    "description": "NoStyle CSS is a lightweight, utility-first CSS framework with zero JavaScript.",
+    "dom": {
+      "link[href*='nostyle']": {
+        "attributes": {
+          "href": "nostyle(?:\\.treeshake)?\\.css"
+        }
+      }
     },
+    "icon": "NoStyleCSS.svg",
     "js": {
       "__NOSTYLE_CSS__.version": "^(.+)$\\;version:\\1"
     },
-    "html": [
-      "<link[^>]+nostyle(?:\\.treeshake)?\\.css"
-    ]
+    "meta": {
+      "css-framework": "NoStyle CSS(?:\\s+v?([\\d.]+))?\\;version:\\1"
+    },
+    "oss": true,
+    "website": "https://fvrvz.github.io/nostyle-css"
   },
   "Noticeable": {
     "cats": [
