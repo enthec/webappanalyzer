@@ -2024,6 +2024,21 @@
     ],
     "website": "https://searchtap.io"
   },
+  "SearXNG": {
+    "cats": [
+      29
+    ],
+    "description": "SearXNG is a free, open-source metasearch engine that aggregates results from other search services without tracking its users.",
+    "icon": "SearXNG.svg",
+    "meta": {
+      "generator": "^searxng/([\\d.]+)\\;version:\\1"
+    },
+    "oss": true,
+    "scriptSrc": [
+      "/static/themes/[\\w-]+/sxng-core\\.min\\.js"
+    ],
+    "website": "https://docs.searxng.org"
+  },
   "Seated": {
     "cats": [
       104
