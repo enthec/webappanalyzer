@@ -3413,6 +3413,26 @@
     "saas": true,
     "website": "https://about.meta.com"
   },
+  "Metabase": {
+    "cats": [
+      10
+    ],
+    "cookies": {
+      "metabase.DEVICE": ""
+    },
+    "cpe": "cpe:2.3:a:metabase:metabase:*:*:*:*:*:*:*:*",
+    "description": "Metabase is an open-source business intelligence tool for querying databases and building dashboards.",
+    "dom": [
+      "script#_metabaseBootstrap"
+    ],
+    "icon": "Metabase.svg",
+    "js": {
+      "MetabaseBootstrap": "",
+      "MetabaseBootstrap.version.tag": "^v([\\d.]+)$\\;version:\\1"
+    },
+    "oss": true,
+    "website": "https://www.metabase.com"
+  },
   "MetaMap": {
     "cats": [
       69
