@@ -279,6 +279,14 @@ Cost indicator (based on a typical plan or average monthly price) and available 
 
 ### Browser extensions
 
+To inspect matching metadata rules from this checkout, build the example extension:
+
+```sh
+python examples/browser-extension/build.py build/metadata-inspector
+```
+
+In Chromium's extension manager, enable developer mode and load the output directory as an unpacked extension. In Firefox, use **about:debugging → This Firefox → Load Temporary Add-on** and select the generated manifest. Click the toolbar action on a web page to see which named metadata fields matched. This example reports individual meta-rule matches. It does not aggregate confidence or infer a version. All matching runs locally on demand.
+
 Two independently maintained browser extensions identify this repository as their data source:
 
 - [Chuk Analyzer for Firefox](https://addons.mozilla.org/firefox/addon/chuk-analyzer/)
