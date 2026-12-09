@@ -12,6 +12,20 @@
 > 
 > There are no changes to be expected in the library. We will update it with the same JSON structure currently in use so the user experience will not be modified.
 
+## Install the fingerprint data with npm
+
+```sh
+npm install github:enthec/webappanalyzer
+```
+
+The package includes the technology definitions, categories, groups, icons and JSON schema. Load the JSON files directly from a Node.js application:
+
+```js
+const categories = require('webappanalyzer/src/categories.json')
+const { WordPress } = require('webappanalyzer/src/technologies/w.json')
+console.log(WordPress.cats.map(id => categories[id].name))
+```
+
 ## Specification
 
 A long list of [regular expressions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions) is used to identify technologies on web pages. Wappalyzer inspects HTML code, as well as JavaScript variables, response headers and more.
