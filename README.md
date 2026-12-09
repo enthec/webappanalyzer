@@ -18,13 +18,14 @@
 npm install github:enthec/webappanalyzer
 ```
 
-The package includes the technology definitions, categories, groups, icons and JSON schema. Load the JSON files directly from a Node.js application:
+The package entry point exposes the complete technology catalog, categories, groups, and schema. To look up the categories assigned to a technology:
 
 ```js
-const categories = require('webappanalyzer/src/categories.json')
-const { WordPress } = require('webappanalyzer/src/technologies/w.json')
-console.log(WordPress.cats.map(id => categories[id].name))
+const { technologies, categories } = require('webappanalyzer')
+console.log(technologies.WordPress.cats.map(id => categories[id].name))
 ```
+
+ES modules can use `import { technologies, categories } from 'webappanalyzer'`. To load just one shard, use a direct JSON path such as `require('webappanalyzer/src/technologies/w.json')`. Icons are available under `src/images/icons/` using each entry's `icon` filename.
 
 ## Specification
 
