@@ -1271,6 +1271,19 @@
     ],
     "website": "https://www.delivra.com"
   },
+  "Dell Technologies": {
+    "cats": [
+      19
+    ],
+    "description": "Dell Technologies provides a domain verification service for its business customers.",
+    "dns": {
+      "TXT": [
+        "^dell-technologies-domain-verification=.+"
+      ]
+    },
+    "icon": "Dell.svg",
+    "website": "https://www.dell.com"
+  },
   "Delm": {
     "cats": [
       100
