@@ -49,3 +49,18 @@ class WordPressResourceTests(unittest.TestCase):
         self.assertTrue(matches_resource_rules(
             '<div class="wp-block-group"><div class="wp-block-image"></div></div>'
         ))
+
+    def test_script_filename_and_hostname_boundaries(self):
+        cases = {
+            "/wp-includes/js/wp-embed.min.js?ver=6.8": True,
+            "wp-embed.min.js": True,
+            "//wp-static.assets.sh/theme.js": True,
+            "/theme/wp-embed.min.js.map": False,
+            "/assets/backup-wp-embed.min.js": False,
+            "/analytics.js?file=/wp-embed.min.js": False,
+            "https://other.example/wp-static.assets.sh/widget.js": False,
+            "https://other-wp-static.assets.sh/widget.js": False,
+        }
+        for src, expected in cases.items():
+            with self.subTest(src=src):
+                self.assertEqual(matches_resource_rules(f'<script src="{src}"></script>'), expected)

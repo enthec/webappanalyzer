@@ -4101,8 +4101,8 @@
     ],
     "saas": true,
     "scriptSrc": [
-      "wp-embed\\.min\\.js",
-      "wp-static\\.assets\\.sh/"
+      "^(?:[^?#]*/)?wp-embed\\.min\\.js(?:[?#]|$)",
+      "^(?:https?:)?//wp-static\\.assets\\.sh(?::[0-9]+)?/"
     ],
     "website": "https://wordpress.org"
   },
