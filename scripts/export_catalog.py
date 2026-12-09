@@ -13,7 +13,14 @@ def export_catalog(directory):
             if isinstance(dom, str):
                 dom = [dom]
             if isinstance(dom, list):
-                technology["dom"] = {selector: {"exists": ""} for selector in dom}
+                rules = {}
+                for entry in dom:
+                    selector, separator, tags = entry.partition(r"\;")
+                    rule = {"exists": separator + tags}
+                    if selector in rules and rules[selector] != rule:
+                        raise ValueError(f"{name}: conflicting existence rules for {selector!r}")
+                    rules[selector] = rule
+                technology["dom"] = rules
             catalog[name] = technology
     return catalog
 
