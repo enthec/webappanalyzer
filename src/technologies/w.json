@@ -5160,6 +5160,20 @@
     "oss": true,
     "website": "https://www.webtoolkit.eu/wt"
   },
+  "Wrike": {
+    "cats": [
+      19
+    ],
+    "description": "Wrike is a cloud-based project management and collaboration platform.",
+    "dns": {
+      "TXT": [
+        "^wrike-verification=.+"
+      ]
+    },
+    "icon": "Wrike.png",
+    "saas": true,
+    "website": "https://www.wrike.com"
+  },
   "WuBook": {
     "cats": [
       93
