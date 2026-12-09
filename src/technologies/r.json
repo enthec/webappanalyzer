@@ -794,6 +794,7 @@
     "icon": "Rayo.png",
     "implies": [
       "AngularJS",
+      ".NET",
       "Microsoft ASP.NET"
     ],
     "js": {
@@ -5107,6 +5108,7 @@
     "implies": [
       "Windows Server",
       "IIS",
+      ".NET",
       "Microsoft ASP.NET"
     ],
     "meta": {

@@ -5974,6 +5974,7 @@
     "description": "SIDEARM Sports provides the software and technology that powers the websites, livestats, and video streaming for athletic programs North America.",
     "icon": "SIDEARM Sports.svg",
     "implies": [
+      ".NET",
       "Microsoft ASP.NET"
     ],
     "js": {
@@ -7017,6 +7018,7 @@
     },
     "icon": "Sitecore.svg",
     "implies": [
+      ".NET",
       "Microsoft ASP.NET"
     ],
     "js": {
@@ -8863,6 +8865,7 @@
     ],
     "icon": "Smartstore.svg",
     "implies": [
+      ".NET",
       "Microsoft ASP.NET"
     ],
     "meta": {
@@ -8896,6 +8899,7 @@
     ],
     "icon": "Smartstore.svg",
     "implies": [
+      ".NET",
       "Microsoft ASP.NET"
     ],
     "website": "https://www.smartstore.com"

@@ -1848,6 +1848,7 @@
     ],
     "description": "HighStore is an ecommerce platform from Iran.",
     "implies": [
+      ".NET",
       "Microsoft ASP.NET"
     ],
     "meta": {

@@ -4751,6 +4751,7 @@
     },
     "icon": "ClickHelp.svg",
     "implies": [
+      ".NET",
       "Microsoft ASP.NET"
     ],
     "pricing": [
@@ -6855,6 +6856,7 @@
     },
     "icon": "Commerce Server.png",
     "implies": [
+      ".NET",
       "Microsoft ASP.NET"
     ],
     "website": "https://commerceserver.net"

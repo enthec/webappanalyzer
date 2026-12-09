@@ -3842,6 +3842,7 @@
     },
     "icon": "Graffiti CMS.png",
     "implies": [
+      ".NET",
       "Microsoft ASP.NET"
     ],
     "meta": {
@@ -3876,6 +3877,7 @@
     ],
     "icon": "GrandNode.svg",
     "implies": [
+      ".NET",
       "Microsoft ASP.NET"
     ],
     "meta": {

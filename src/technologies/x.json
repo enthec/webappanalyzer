@@ -213,6 +213,7 @@
     ],
     "icon": "xeora.png",
     "implies": [
+      ".NET",
       "Microsoft ASP.NET"
     ],
     "scriptSrc": [
