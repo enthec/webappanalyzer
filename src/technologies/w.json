@@ -807,6 +807,7 @@
     ],
     "description": "Web Wiz Forums is a web-based forum software that enables developers to create and manage online discussion boards or forums for engaging user interactions and community building.",
     "implies": [
+      ".NET",
       "Microsoft ASP.NET"
     ],
     "meta": {

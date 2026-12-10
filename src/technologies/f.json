@@ -597,6 +597,7 @@
     "icon": "FAST Search for SharePoint.png",
     "implies": [
       "Microsoft SharePoint",
+      ".NET",
       "Microsoft ASP.NET"
     ],
     "url": [
@@ -4190,6 +4191,7 @@
     },
     "icon": "ForoshGostar.svg",
     "implies": [
+      ".NET",
       "Microsoft ASP.NET"
     ],
     "meta": {
@@ -4748,6 +4750,7 @@
     ],
     "icon": "FreeTextBox.png",
     "implies": [
+      ".NET",
       "Microsoft ASP.NET"
     ],
     "js": {

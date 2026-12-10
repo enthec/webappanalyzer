@@ -1,4 +1,11 @@
 {
+  ".NET": {
+    "cats": [
+      47
+    ],
+    "description": ".NET is a cross-platform developer platform for building and running applications.",
+    "website": "https://dotnet.microsoft.com/"
+  },
   "10to8": {
     "cats": [
       72

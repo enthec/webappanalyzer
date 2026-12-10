@@ -293,6 +293,7 @@
     "description": "ABP Framework is a complete infrastructure to create modern web applications by following the best practices and conventions of software development.",
     "icon": "abp.svg",
     "implies": [
+      ".NET",
       "Microsoft ASP.NET"
     ],
     "js": {
@@ -8177,6 +8178,7 @@
     "description": "ASP.NET Boilerplate is a general purpose application framework especially designed for new modern web applications. It uses already familiar tools and implements best practices around them to provide you a SOLID development experience.",
     "icon": "aspnetboilerplate.png",
     "implies": [
+      ".NET",
       "Microsoft ASP.NET"
     ],
     "js": {

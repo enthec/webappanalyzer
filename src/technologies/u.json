@@ -478,6 +478,7 @@
     },
     "icon": "Umbraco.svg",
     "implies": [
+      ".NET",
       "Microsoft ASP.NET"
     ],
     "js": {

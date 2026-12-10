@@ -1907,6 +1907,7 @@
     ],
     "icon": "tessitura.svg",
     "implies": [
+      ".NET",
       "Microsoft ASP.NET",
       "IIS",
       "Windows Server"
