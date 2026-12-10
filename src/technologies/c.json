@@ -3650,6 +3650,20 @@
     "saas": true,
     "website": "https://www.cisco.com"
   },
+  "Cisco Intersight": {
+    "cats": [
+      19
+    ],
+    "description": "Cisco Intersight is a cloud-based infrastructure management platform.",
+    "dns": {
+      "TXT": [
+        "^intersight=[0-9a-f]{64}$"
+      ]
+    },
+    "icon": "Cisco.svg",
+    "saas": true,
+    "website": "https://intersight.com"
+  },
   "Citizen Space": {
     "cats": [
       1
