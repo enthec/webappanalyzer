@@ -5129,6 +5129,20 @@
     ],
     "website": "https://wordpress.org/plugins/wps-visitor-counter/"
   },
+  "Wrike": {
+    "cats": [
+      19
+    ],
+    "description": "Wrike is a cloud-based project management and collaboration platform.",
+    "dns": {
+      "TXT": [
+        "^wrike-verification=(?:[a-zA-Z0-9+/]{4})+(?:[a-zA-Z0-9+/]{2}==|[a-zA-Z0-9+/]{3}=)?$"
+      ]
+    },
+    "icon": "Wrike.png",
+    "saas": true,
+    "website": "https://www.wrike.com"
+  },
   "WSHOP": {
     "cats": [
       6
