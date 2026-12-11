@@ -207,6 +207,14 @@ Application version information can be obtained from a pattern using a capture g
 
 ### DOM
 
+For consumers with a statically typed JSON decoder, run the following from the repository root:
+
+```sh
+python scripts/export_catalog.py > catalog.json
+```
+
+The export contains one object keyed by technology name. Every present `dom` field is a map from CSS selector to rule object. A selector that checks only for presence maps to `{"exists": ""}`. Attribute, property, text and tagged existence rules keep their original values. Other fields use the same representation as the source catalog.
+
 Dom data type can be either:
 
 - `[]string`: list of [query selectors](https://developer.mozilla.org/en-US/docs/Web/API/Document/querySelectorAll)
