@@ -5143,6 +5143,21 @@
     "saas": true,
     "website": "https://www.wrike.com"
   },
+  "WriteFreely": {
+    "cats": [
+      11
+    ],
+    "description": "WriteFreely is a free, open-source, minimalist blogging platform that federates over ActivityPub.",
+    "dom": [
+      "a[href='https://writefreely.org']"
+    ],
+    "icon": "WriteFreely.png",
+    "meta": {
+      "generator": "^WriteFreely$"
+    },
+    "oss": true,
+    "website": "https://writefreely.org"
+  },
   "WSHOP": {
     "cats": [
       6
