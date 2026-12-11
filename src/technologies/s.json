@@ -3958,6 +3958,18 @@
     "saas": true,
     "website": "https://web.sharing.tw"
   },
+  "Sharkey": {
+    "cats": [
+      2
+    ],
+    "description": "Sharkey is a free, open-source decentralised microblogging server, a fork of Misskey, that federates over ActivityPub.",
+    "dom": [
+      "link[href*='/static-assets/fonts/sharkey-icons/']"
+    ],
+    "icon": "Sharkey.png",
+    "oss": true,
+    "website": "https://joinsharkey.org"
+  },
   "Sharpay": {
     "cats": [
       94
