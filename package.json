@@ -1,0 +1,13 @@
+{
+  "name": "webappanalyzer",
+  "version": "0.0.0",
+  "private": true,
+  "main": "index.js",
+  "description": "Technology fingerprints and category definitions from WebAppAnalyzer",
+  "license": "GPL-3.0",
+  "files": [
+    "index.js",
+    "schema.json",
+    "src"
+  ]
+}
