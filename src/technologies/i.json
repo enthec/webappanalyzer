@@ -208,6 +208,19 @@
     ],
     "website": "https://www.icegram.com"
   },
+  "Iceshrimp.NET": {
+    "cats": [
+      2
+    ],
+    "description": "Iceshrimp.NET is a free, open-source decentralised microblogging server written in .NET that federates over ActivityPub.",
+    "dom": [
+      "link[href*='/_content/Iceshrimp.Assets.']",
+      "link[href*='Iceshrimp.Backend.'][href$='.styles.css']"
+    ],
+    "icon": "Iceshrimp.NET.png",
+    "oss": true,
+    "website": "https://iceshrimp.net"
+  },
   "iCheck": {
     "cats": [
       59
