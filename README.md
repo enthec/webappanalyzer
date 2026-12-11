@@ -274,3 +274,26 @@ Cost indicator (based on a typical plan or average monthly price) and available 
 - `recurring`: Subscriptions available
 - `poa`: Price on asking
 - `payg`: Pay as you go (e.g. commissions or usage-based fees)
+
+## Using the catalog
+
+### Browser extensions
+
+To inspect matching metadata rules from this checkout, build the example extension:
+
+```sh
+python examples/browser-extension/build.py build/metadata-inspector
+```
+
+In Chromium's extension manager, enable developer mode and load the output directory as an unpacked extension. In Firefox, use **about:debugging → This Firefox → Load Temporary Add-on** and select the generated manifest. Click the toolbar action on a web page to see which named metadata fields matched. This example reports individual meta-rule matches. It does not aggregate confidence or infer a version. All matching runs locally on demand.
+
+Two independently maintained browser extensions identify this repository as their data source:
+
+- [Chuk Analyzer for Firefox](https://addons.mozilla.org/firefox/addon/chuk-analyzer/)
+- [Tech Stack Detector for Chrome and Chromium](https://chromewebstore.google.com/detail/tech-stack-detector/pmmkeonidojoegephanpbnihagjkdeph)
+
+### Vulnerability reporting for an asset inventory
+
+The optional `cpe` field identifies a product. Many entries use a wildcard for its version. For a vulnerability report on software you manage, confirm the installed product, version and edition in your inventory, then check the vendor advisory and its affected-version ranges. Vendors sometimes backport fixes under an older upstream version number.
+
+When exporting a finding, record the inventory identifier, installed version, advisory or CVE link, and the evidence for the affected status. Use an unknown status when the version or applicability is unresolved. The [NVD applicability documentation](https://nvd.nist.gov/vuln/vulnerability-detail-pages) explains how to interpret CPE configurations associated with a CVE.
