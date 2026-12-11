@@ -14005,6 +14005,18 @@
     "saas": true,
     "website": "https://www.strut.fit"
   },
+  "STTC by Sanitize": {
+    "cats": [
+      57
+    ],
+    "description": "STTC is an HTML-first, Bun-native static site renderer with components, images, SEO and discovery output built in.",
+    "icon": "STTC.svg",
+    "meta": {
+      "generator": "^STTC$"
+    },
+    "oss": true,
+    "website": "https://github.com/asgerkrause/sttc"
+  },
   "STUDIO": {
     "cats": [
       51
