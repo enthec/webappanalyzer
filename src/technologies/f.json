@@ -5019,6 +5019,21 @@
     ],
     "website": "https://www.friendbuy.com"
   },
+  "Friendica": {
+    "cats": [
+      2
+    ],
+    "description": "Friendica is a free, open-source decentralised social network server that federates with other servers over ActivityPub, diaspora* and OStatus.",
+    "headers": {
+      "X-Friendica-Version": "^([\\d.]+)\\;version:\\1"
+    },
+    "icon": "Friendica.png",
+    "meta": {
+      "generator": "^Friendica ([\\d.]+)\\;version:\\1"
+    },
+    "oss": true,
+    "website": "https://friendi.ca"
+  },
   "Friendly Analytics": {
     "cats": [
       10
