@@ -2468,6 +2468,25 @@
     ],
     "website": "https://www.hostinger.com"
   },
+  "Hostinger AI Builder": {
+    "cats": [
+      51
+    ],
+    "description": "Hostinger AI Builder (formerly Hostinger Horizons) is a platform that generates and hosts websites and web apps from text prompts.",
+    "headers": {
+      "X-Powered-By": "^Hostinger (?:AI Builder|Horizons)$"
+    },
+    "icon": "Hostinger.svg",
+    "meta": {
+      "generator": "^Hostinger Horizons$"
+    },
+    "pricing": [
+      "low",
+      "recurring"
+    ],
+    "saas": true,
+    "website": "https://www.hostinger.com/ai-builder"
+  },
   "Hostinger CDN": {
     "cats": [
       31
@@ -2482,25 +2501,6 @@
       "recurring"
     ],
     "website": "https://www.hostinger.com"
-  },
-  "Hostinger Horizons": {
-    "cats": [
-      51
-    ],
-    "description": "Hostinger Horizons is a no-code web app builder designed to simplify web application creation without requiring programming knowledge.",
-    "headers": {
-      "X-Powered-By": "^Hostinger Horizons$"
-    },
-    "icon": "Hostinger.svg",
-    "meta": {
-      "generator": "^Hostinger Horizons$"
-    },
-    "pricing": [
-      "low",
-      "recurring"
-    ],
-    "saas": true,
-    "website": "https://www.hostinger.com/horizons"
   },
   "Hostinger Website Builder": {
     "cats": [
