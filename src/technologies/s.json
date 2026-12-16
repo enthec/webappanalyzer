@@ -10187,6 +10187,39 @@
     "saas": true,
     "website": "https://www.solvemate.com"
   },
+  "Solvexo": {
+    "cats": [
+      6
+    ],
+    "description": "Solvexo is an all-in-one commerce platform for online stores, point of sale, digital products and services.",
+    "headers": {
+      "x-solvexo-platform": "",
+      "x-solvexo-store": "",
+      "x-powered-by": "^Solvexo$"
+    },
+    "meta": {
+      "generator": "^Solvexo$",
+      "solvexo-shop-id": ""
+    },
+    "js": {
+      "Solvexo": "",
+      "Solvexo.platform": "^Solvexo$",
+      "Solvexo.shop": ""
+    },
+    "scriptSrc": [
+      "/_solvexo/storefront\\.js"
+    ],
+    "url": [
+      "^https?://[^/]+\\.solvexo\\.store(?:/|$)"
+    ],
+    "saas": true,
+    "pricing": [
+      "low",
+      "recurring"
+    ],
+    "website": "https://www.solvexo.store",
+    "icon": "Solvexo.png"
+  },
   "Solvvy": {
     "cats": [
       52
