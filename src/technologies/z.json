@@ -999,6 +999,15 @@
     ],
     "website": "https://zieny.com"
   },
+  "Zig": {
+    "cats": [
+      27
+    ],
+    "description": "Zig is a general-purpose programming language and toolchain for maintaining robust, optimal, and reusable software.",
+    "icon": "Zig.svg",
+    "oss": true,
+    "website": "https://ziglang.org"
+  },
   "Ziggy": {
     "cats": [
       59
@@ -1030,6 +1039,21 @@
     ],
     "oss": true,
     "website": "https://www.zimbra.com/"
+  },
+  "Zine": {
+    "cats": [
+      57
+    ],
+    "description": "Zine is a static site generator written in Zig.",
+    "icon": "default.svg",
+    "implies": [
+      "Zig"
+    ],
+    "meta": {
+      "generator": "^Zine(?: v?([\\d\\.]+))?$\\;version:\\1"
+    },
+    "oss": true,
+    "website": "https://zine-ssg.io"
   },
   "ZingChart": {
     "cats": [
