@@ -270,6 +270,26 @@
     "saas": true,
     "website": "https://ulogin.ru"
   },
+  "Ultanimus": {
+    "cats": [
+      10
+    ],
+    "description": "Ultanimus is a cookieless web and product analytics platform.",
+    "icon": "Ultanimus.svg",
+    "js": {
+      "ultanimus.track": ""
+    },
+    "pricing": [
+      "low",
+      "freemium",
+      "recurring"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "[/.]ultanimus\\.com/s\\.js"
+    ],
+    "website": "https://ultanimus.com"
+  },
   "Ultimate": {
     "cats": [
       52,
