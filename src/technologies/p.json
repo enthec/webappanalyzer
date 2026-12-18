@@ -3675,6 +3675,19 @@
     ],
     "website": "https://pii.ai"
   },
+  "PieFed": {
+    "cats": [
+      2
+    ],
+    "description": "PieFed is a free, open-source link aggregator and discussion forum that federates with Lemmy and other servers over ActivityPub.",
+    "dom": [
+      "a[href^='https://join.piefed.social']",
+      "link[href*='/static/images/piefed_logo_icon']"
+    ],
+    "icon": "PieFed.png",
+    "oss": true,
+    "website": "https://join.piefed.social"
+  },
   "Piggy": {
     "cats": [
       84
