@@ -5663,6 +5663,19 @@
     "saas": true,
     "website": "https://fundrazr.com"
   },
+  "Funkwhale": {
+    "cats": [
+      38
+    ],
+    "description": "Funkwhale is a free, open-source platform for hosting, sharing and listening to music and podcasts that federates over ActivityPub.",
+    "icon": "Funkwhale.svg",
+    "meta": {
+      "application-name": "^Funkwhale$",
+      "generator": "^Funkwhale$"
+    },
+    "oss": true,
+    "website": "https://funkwhale.audio"
+  },
   "Funnel Science": {
     "cats": [
       32
