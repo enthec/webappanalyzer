@@ -2466,6 +2466,26 @@
     ],
     "website": "https://www.embluemail.com/en"
   },
+  "EmDash": {
+    "cats": [
+      1
+    ],
+    "description": "EmDash is an open-source CMS built on Astro that runs on Cloudflare Workers or Node.js.",
+    "dom": {
+      "img[src*='/_emdash/api/media/file/'], img[src*='%2F_emdash%2Fapi%2Fmedia%2Ffile%2F'], img[srcset*='/_emdash/api/media/file/'], img[srcset*='%2F_emdash%2Fapi%2Fmedia%2Ffile%2F'], link[href*='/_emdash/api/media/file/'], meta[content*='/_emdash/api/media/file/']": {
+        "exists": ""
+      }
+    },
+    "icon": "EmDash.svg",
+    "implies": [
+      "Astro"
+    ],
+    "meta": {
+      "generator": "^EmDash(?:\\s([\\d.]+))?$\\;version:\\1"
+    },
+    "oss": true,
+    "website": "https://emdashcms.com"
+  },
   "Emergent": {
     "cats": [
       1
