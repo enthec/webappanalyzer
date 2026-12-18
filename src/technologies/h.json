@@ -2468,6 +2468,28 @@
     ],
     "website": "https://www.hostinger.com"
   },
+  "Hostinger AI Builder": {
+    "cats": [
+      51
+    ],
+    "description": "Hostinger AI Builder (formerly Hostinger Website Builder and Hostinger Horizons) is a website and web app builder with a drag-and-drop editor and an AI agent mode that generates sites from text prompts.",
+    "headers": {
+      "X-Powered-By": "^(?:Hostinger AI Builder|Hostinger Horizons|HostingerWebsiteBuilder)$"
+    },
+    "icon": "Hostinger.svg",
+    "meta": {
+      "generator": "^Hostinger (?:AI Builder|Horizons|Website Builder)$"
+    },
+    "pricing": [
+      "low",
+      "recurring"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "userapp\\.zyrosite\\.com/"
+    ],
+    "website": "https://www.hostinger.com/ai-builder"
+  },
   "Hostinger CDN": {
     "cats": [
       31
@@ -2480,47 +2502,6 @@
     "pricing": [
       "low",
       "recurring"
-    ],
-    "website": "https://www.hostinger.com"
-  },
-  "Hostinger Horizons": {
-    "cats": [
-      51
-    ],
-    "description": "Hostinger Horizons is a no-code web app builder designed to simplify web application creation without requiring programming knowledge.",
-    "headers": {
-      "X-Powered-By": "^Hostinger Horizons$"
-    },
-    "icon": "Hostinger.svg",
-    "meta": {
-      "generator": "^Hostinger Horizons$"
-    },
-    "pricing": [
-      "low",
-      "recurring"
-    ],
-    "saas": true,
-    "website": "https://www.hostinger.com/horizons"
-  },
-  "Hostinger Website Builder": {
-    "cats": [
-      51
-    ],
-    "description": "Hostinger Website Builder is a web-based platform that allows users to create and design websites without needing to write code or have extensive technical knowledge.",
-    "icon": "Hostinger.svg",
-    "implies": [
-      "Vue.js"
-    ],
-    "meta": {
-      "generator": "Hostinger Website Builder"
-    },
-    "pricing": [
-      "low",
-      "recurring"
-    ],
-    "saas": true,
-    "scriptSrc": [
-      "userapp\\.zyrosite\\.com/"
     ],
     "website": "https://www.hostinger.com"
   },
