@@ -3670,6 +3670,19 @@
     ],
     "website": "https://owlcarousel2.github.io/OwlCarousel2/"
   },
+  "Owncast": {
+    "cats": [
+      103
+    ],
+    "description": "Owncast is a free, open-source, self-hosted live video streaming and chat server.",
+    "dom": [
+      "a[href='https://owncast.online/help']",
+      "a[href='https://github.com/owncast/owncast']"
+    ],
+    "icon": "Owncast.svg",
+    "oss": true,
+    "website": "https://owncast.online"
+  },
   "ownCloud": {
     "cats": [
       19
