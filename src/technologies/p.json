@@ -951,6 +951,7 @@
     },
     "icon": "parselecom.png",
     "implies": [
+      ".NET",
       "Microsoft ASP.NET",
       "IIS",
       "Windows Server"
@@ -1163,6 +1164,7 @@
     "icon": "Parttrap.png",
     "implies": [
       "Handlebars",
+      ".NET",
       "Microsoft ASP.NET",
       "Bootstrap"
     ],
@@ -7851,6 +7853,7 @@
     "description": "Progress Sitefinity is a content management system (CMS) that you use to create, store, manage, and present content on your website.",
     "icon": "Sitefinity.svg",
     "implies": [
+      ".NET",
       "Microsoft ASP.NET"
     ],
     "js": {

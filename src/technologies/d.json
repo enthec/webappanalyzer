@@ -2763,6 +2763,7 @@
     ],
     "icon": "DNN.svg",
     "implies": [
+      ".NET",
       "Microsoft ASP.NET"
     ],
     "js": {
@@ -4566,6 +4567,7 @@
     ],
     "icon": "Dynamicweb.svg",
     "implies": [
+      ".NET",
       "Microsoft ASP.NET"
     ],
     "meta": {

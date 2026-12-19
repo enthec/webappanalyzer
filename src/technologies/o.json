@@ -2034,6 +2034,7 @@
     ],
     "icon": "OpenText.svg",
     "implies": [
+      ".NET",
       "Microsoft ASP.NET"
     ],
     "website": "https://www.opentext.com/products/content-management-system"
@@ -2047,6 +2048,7 @@
     ],
     "icon": "OpenText Web Solutions.png",
     "implies": [
+      ".NET",
       "Microsoft ASP.NET"
     ],
     "website": "https://websolutions.opentext.com"
@@ -2371,6 +2373,7 @@
     },
     "icon": "Optimizely.svg",
     "implies": [
+      ".NET",
       "Microsoft ASP.NET"
     ],
     "js": {
@@ -2841,6 +2844,7 @@
     },
     "icon": "Orchard Core.svg",
     "implies": [
+      ".NET",
       "Microsoft ASP.NET"
     ],
     "meta": {
@@ -2863,6 +2867,7 @@
     },
     "icon": "Orckestra.svg",
     "implies": [
+      ".NET",
       "Microsoft ASP.NET"
     ],
     "meta": {
@@ -3424,6 +3429,7 @@
     ],
     "icon": "Outlook.svg",
     "implies": [
+      ".NET",
       "Microsoft ASP.NET"
     ],
     "js": {
