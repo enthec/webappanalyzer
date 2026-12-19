@@ -4511,6 +4511,24 @@
     ],
     "website": "https://groupbyinc.com/"
   },
+  "Grow Orders": {
+    "cats": [
+      6
+    ],
+    "description": "Grow Orders is an Arabic-first e-commerce platform for Egyptian and Arab merchants to create online stores and landing pages with cash-on-delivery ordering.",
+    "icon": "Grow Orders.png",
+    "meta": {
+      "application-name": "^Grow Orders$",
+      "generator": "^Grow Orders$"
+    },
+    "pricing": [
+      "low",
+      "recurring",
+      "payg"
+    ],
+    "saas": true,
+    "website": "https://grow-orders.com"
+  },
   "Growave": {
     "cats": [
       32,
