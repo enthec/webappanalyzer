@@ -64,6 +64,7 @@
     ],
     "description": "Zaher is a hosted ecommerce platform for selling physical and digital products, bookings and memberships, aimed at businesses in Saudi Arabia and the Gulf.",
     "headers": {
+      "x-powered-by": "^Zaher$",
       "x-zaher-version": ""
     },
     "icon": "Zaher.svg",
