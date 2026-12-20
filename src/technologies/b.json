@@ -2423,6 +2423,24 @@
     ],
     "website": "https://lets-blade.com"
   },
+  "Blade React Bridge": {
+    "cats": [
+      18
+    ],
+    "description": "Blade React Bridge turns native Laravel Blade into a React single-page application without writing React, with automatic site lightening.",
+    "icon": "Blade React Bridge.svg",
+    "implies": [
+      "Laravel",
+      "React"
+    ],
+    "js": {
+      "BladeReact.version": ""
+    },
+    "scriptSrc": [
+      "/blade-react/runtime\\.js"
+    ],
+    "website": "https://github.com/ibraimfarag/blade-react-bridge"
+  },
   "Blankshield": {
     "cats": [
       16
