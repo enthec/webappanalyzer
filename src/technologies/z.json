@@ -58,6 +58,26 @@
     ],
     "website": "https://zadarma.com"
   },
+  "Zaher": {
+    "cats": [
+      6
+    ],
+    "description": "Zaher is a hosted ecommerce platform for selling physical and digital products, bookings and memberships, aimed at businesses in Saudi Arabia and the Gulf.",
+    "headers": {
+      "x-powered-by": "^Zaher$",
+      "x-zaher-version": ""
+    },
+    "icon": "Zaher.svg",
+    "meta": {
+      "generator": "^Zaher$",
+      "zaher-version": ""
+    },
+    "saas": true,
+    "url": [
+      "^https?://[^/]+\\.myzaher\\.io"
+    ],
+    "website": "https://zaher.io"
+  },
   "Zakeke": {
     "cats": [
       76
