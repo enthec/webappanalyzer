@@ -4315,6 +4315,21 @@
     ],
     "website": "https://bookvisit.com"
   },
+  "BookWyrm": {
+    "cats": [
+      2
+    ],
+    "description": "BookWyrm is a free, open-source social network for tracking and reviewing books that federates over ActivityPub.",
+    "dom": [
+      "a[href='https://github.com/bookwyrm-social/bookwyrm']"
+    ],
+    "icon": "BookWyrm.png",
+    "oss": true,
+    "scriptSrc": [
+      "/static/js/bookwyrm\\.[0-9a-f]+\\.js"
+    ],
+    "website": "https://joinbookwyrm.com"
+  },
   "Bool TypeScript": {
     "cats": [
       12
