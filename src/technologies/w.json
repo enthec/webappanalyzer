@@ -4376,6 +4376,23 @@
     ],
     "website": "https://www.worketc.com"
   },
+  "Workfile": {
+    "cats": [
+      51
+    ],
+    "description": "Workfile is a website builder that makes and hosts sites for small businesses from a conversation with AI.",
+    "icon": "Workfile.svg",
+    "meta": {
+      "generator": "^Workfile$"
+    },
+    "pricing": [
+      "freemium",
+      "low",
+      "recurring"
+    ],
+    "saas": true,
+    "website": "https://workfile.io"
+  },
   "Workplace by Meta": {
     "cats": [
       19
