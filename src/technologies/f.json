@@ -4699,6 +4699,25 @@
     ],
     "website": "https://freedomkit.ai"
   },
+  "freeehouse": {
+    "cats": [
+      51
+    ],
+    "description": "freeehouse is a German website builder and managed website service for small businesses.",
+    "headers": {
+      "X-Powered-By": "^freeehouse$"
+    },
+    "meta": {
+      "generator": "^freeehouse$"
+    },
+    "icon": "freeehouse.svg",
+    "saas": true,
+    "pricing": [
+      "recurring",
+      "low"
+    ],
+    "website": "https://www.freeehouse.de"
+  },
   "Freemius": {
     "cats": [
       6
