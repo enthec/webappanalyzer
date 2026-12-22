@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<title>freeehouse</title>
+<rect width="100" height="100" fill="#0F1426"/>
+<g transform="translate(13 22.5) scale(1.76)"><path d="M1.90 15 H19.10 A8.6 8.6 0 1 0 16.89 20.75" fill="none" stroke="#52462C" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M10.90 15 H28.10 A8.6 8.6 0 1 0 25.89 20.75" fill="none" stroke="#9F8034" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M19.90 15 H37.10 A8.6 8.6 0 1 0 34.89 20.75" fill="none" stroke="#FFC83D" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>
