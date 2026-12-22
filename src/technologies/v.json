@@ -49,6 +49,24 @@
     ],
     "website": "https://vaadin.com"
   },
+  "vaaling": {
+    "cats": [
+      75
+    ],
+    "description": "vaaling is a German email hosting and domain provider.",
+    "dns": {
+      "MX": [
+        "mail\\.vaaling\\.de"
+      ]
+    },
+    "icon": "vaaling.svg",
+    "saas": true,
+    "pricing": [
+      "recurring",
+      "low"
+    ],
+    "website": "https://vaaling.de"
+  },
   "Vacation Labs": {
     "cats": [
       93
