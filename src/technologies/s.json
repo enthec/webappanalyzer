@@ -11200,21 +11200,10 @@
     },
     "saas": true,
     "scriptSrc": [
-      "cdnjs\\.cloudflare\\.com/ajax/libs/spin\\.js/([\\d\\.]+)/spin\\.min\\.js\\;version:\\1"
-    ],
-    "website": "https://spin.js.org"
-  },
-  "spin.js": {
-    "cats": [
-      25
-    ],
-    "description": "Configurable JavaScript/CSS spinner that can be used as a resolution-independent loading indicator",
-    "icon": "spin.js.png",
-    "oss": true,
-    "scriptSrc": [
+      "cdnjs\\.cloudflare\\.com/ajax/libs/spin\\.js/([\\d\\.]+)/spin\\.min\\.js\\;version:\\1",
       "spin(?:\\.min)?\\.js(?:\\?ver=([\\d.]+))?\\;version:\\1"
     ],
-    "website": "https://spin.js.org/"
+    "website": "https://spin.js.org"
   },
   "Spine.js": {
     "cats": [

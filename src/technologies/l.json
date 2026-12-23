@@ -2621,22 +2621,6 @@
     ],
     "website": "https://www.litespeedtech.com/products/cache-plugins/wordpress-acceleration"
   },
-  "Litespeed Cache": {
-    "cats": [
-      23,
-      87
-    ],
-    "description": "LiteSpeed Cache is an all-in-one site acceleration plugin for WordPress.",
-    "headers": {
-      "x-litespeed-cache": "",
-      "x-turbo-charged-by": "LiteSpeed"
-    },
-    "icon": "litespeed-cache.png",
-    "requires": [
-      "WordPress"
-    ],
-    "website": "https://wordpress.org/plugins/litespeed-cache/"
-  },
   "Lithium": {
     "cats": [
       1
