@@ -4072,7 +4072,12 @@
     "dom": [
       "div[class*='wp-block-group'] > div[class*='wp-block-']",
       "link[rel~=stylesheet][href*='/wp-content/'] ~ link[rel~=stylesheet][href*='/wp-includes/']",
-      "link[rel~=stylesheet][href*='/wp-includes/'] ~ link[rel~=stylesheet][href*='/wp-content/']"
+      "link[rel~=stylesheet][href*='/wp-includes/'] ~ link[rel~=stylesheet][href*='/wp-content/']",
+      "link[rel~=stylesheet][id$='-css'][href*='/wp-content/']",
+      "link[rel~=stylesheet][id$='-css'][href*='/wp-includes/']",
+      "script[id$='-js'][src*='/wp-content/']",
+      "script[id$='-js'][src*='/wp-includes/']",
+      "link[rel='https://api.w.org/']"
     ],
     "headers": {
       "X-Pingback": "/xmlrpc\\.php$",
