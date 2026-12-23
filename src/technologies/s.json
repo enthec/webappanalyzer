@@ -9068,6 +9068,25 @@
     "saas": true,
     "website": "https://smilii.net"
   },
+  "Smith & Victory": {
+    "cats": [
+      51
+    ],
+    "description": "Smith & Victory is a German marketing agency that builds and manages websites for its clients.",
+    "headers": {
+      "X-Powered-By": "^Smith & Victory$"
+    },
+    "meta": {
+      "generator": "^Smith & Victory$"
+    },
+    "icon": "Smith & Victory.svg",
+    "saas": true,
+    "pricing": [
+      "recurring",
+      "mid"
+    ],
+    "website": "https://www.smithvictory.de"
+  },
   "Smootify": {
     "cats": [
       6
