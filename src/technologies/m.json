@@ -5593,12 +5593,26 @@
     "cats": [
       51
     ],
-    "description": "Modulify is a platform that enables the creation and deployment of scalable websites.",
+    "description": "Modulify is an AI website builder that designs, builds and hosts websites and web apps from text prompts.",
     "dom": [
       "html[data-wf-domain^='mdlfy-']"
     ],
     "icon": "Modulify.svg",
+    "meta": {
+      "generator": "^Modulify$"
+    },
+    "pricing": [
+      "low",
+      "freemium",
+      "recurring"
+    ],
     "saas": true,
+    "scriptSrc": [
+      "^https?://analytics\\.modulify\\.ai/js/pa-"
+    ],
+    "url": [
+      "^https?://[^/]+\\.modulify\\.website"
+    ],
     "website": "https://modulify.ai"
   },
   "MODX": {
