@@ -6792,18 +6792,6 @@
     ],
     "website": "https://www.movylo.com"
   },
-  "Moxie": {
-    "cats": [
-      5,
-      68
-    ],
-    "description": "Pollyfills for XHR2 and File API",
-    "oss": true,
-    "scriptSrc": [
-      "moxie(?:\\.min)?\\.js(?:\\?ver=([\\d.]+))?\\;version:\\1"
-    ],
-    "website": "https://github.com/moxiecode/moxie"
-  },
   "mOxie": {
     "cats": [
       59
@@ -6817,6 +6805,9 @@
     "pricing": [
       "low",
       "recurring"
+    ],
+    "scriptSrc": [
+      "moxie(?:\\.min)?\\.js(?:\\?ver=([\\d.]+))?\\;version:\\1"
     ],
     "website": "https://github.com/moxiecode/moxie"
   },

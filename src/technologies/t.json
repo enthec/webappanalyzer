@@ -4080,25 +4080,15 @@
     ],
     "description": "Timeago is a jQuery plugin that automatically updates fuzzy timestamps.",
     "icon": "Timeago.svg",
-    "saas": true,
-    "scriptSrc": [
-      "jquery\\.timeago\\.js"
-    ],
-    "website": "https://timeago.yarp.com"
-  },
-  "timeago": {
-    "cats": [
-      59
-    ],
-    "description": "Timeago is a jQuery plugin that makes it easy to support automatically updating fuzzy timestamps.",
     "js": {
       "timeago": ""
     },
-    "oss": true,
+    "saas": true,
     "scriptSrc": [
+      "jquery\\.timeago\\.js",
       "(?:((?:\\d+\\.)+\\d+)\\/)?(?:jquery\\.)?[Tt]imeago(?:_mkdocs_material)?(?:\\.full)?(?:\\.locales)?(?:\\.native)?(?:\\.min)?\\.js\\;version:\\1"
     ],
-    "website": "https://timeago.yarp.com/"
+    "website": "https://timeago.yarp.com"
   },
   "Timepad": {
     "cats": [
