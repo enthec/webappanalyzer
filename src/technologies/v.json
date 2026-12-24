@@ -3022,6 +3022,7 @@
     ],
     "icon": "VP-ASP.png",
     "implies": [
+      ".NET",
       "Microsoft ASP.NET"
     ],
     "scriptSrc": [

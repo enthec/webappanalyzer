@@ -4015,6 +4015,9 @@
       "<input[^>]+name=\"__VIEWSTATE"
     ],
     "icon": "Microsoft ASP.NET.svg",
+    "implies": [
+      ".NET"
+    ],
     "url": [
       "\\.aspx?(?:$|\\?)"
     ],
@@ -4366,6 +4369,7 @@
     "description": "Milestone CMS is a SEO-first CMS that offers built-in advanced schema markups and Core Web Vitals conformance for improved search performance.",
     "icon": "Milestone.svg",
     "implies": [
+      ".NET",
       "Microsoft ASP.NET"
     ],
     "meta": {

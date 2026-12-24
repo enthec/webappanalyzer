@@ -2097,6 +2097,7 @@
     ],
     "icon": "nopCommerce.svg",
     "implies": [
+      ".NET",
       "Microsoft ASP.NET"
     ],
     "meta": {
@@ -2115,6 +2116,7 @@
     ],
     "icon": "nopStation.png",
     "implies": [
+      ".NET",
       "Microsoft ASP.NET"
     ],
     "requires": [

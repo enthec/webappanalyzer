@@ -930,6 +930,7 @@
     },
     "icon": "kestrel.svg",
     "implies": [
+      ".NET",
       "Microsoft ASP.NET"
     ],
     "website": "https://docs.microsoft.com/en-us/aspnet/core/fundamentals/servers/kestrel"
@@ -2208,6 +2209,7 @@
     "description": "KobiMaster is an ecommerce platform from Turkey.",
     "icon": "Kobimaster.svg",
     "implies": [
+      ".NET",
       "Microsoft ASP.NET"
     ],
     "js": {
@@ -2510,6 +2512,7 @@
     },
     "icon": "Kooboo CMS.svg",
     "implies": [
+      ".NET",
       "Microsoft ASP.NET"
     ],
     "oss": true,
