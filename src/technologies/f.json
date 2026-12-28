@@ -781,17 +781,6 @@
     "saas": true,
     "website": "https://fastspring.com"
   },
-  "Fastspring": {
-    "cats": [
-      6
-    ],
-    "html": [
-      "<a [^>]*href=\"https?://sites\\.fastspring\\.com",
-      "<form [^>]*action=\"https?://sites\\.fastspring\\.com"
-    ],
-    "icon": "fastspring.png",
-    "website": "https://fastspring.com"
-  },
   "FastTony": {
     "cats": [
       36
@@ -4489,6 +4478,9 @@
       26
     ],
     "description": "Framework7 is a mobile HTML framework designed for creating iOS and Android applications with a native-like user experience.",
+    "dom": [
+      "link[href*='framework7'], .framework7-root, .framework7-modals"
+    ],
     "icon": "Framework7.svg",
     "js": {
       "Framework7.Component": ""
@@ -4498,24 +4490,11 @@
       "low",
       "recurring"
     ],
-    "website": "https://framework7.io"
-  },
-  "framework7": {
-    "cats": [
-      59,
-      66
-    ],
-    "description": "Full Featured Mobile HTML Framework For Building iOS & Android Apps.",
-    "dom": [
-      "link[href*='framework7'], .framework7-root, .framework7-modals"
-    ],
-    "icon": "framework7.png",
-    "oss": true,
     "scriptSrc": [
       "(?:\\/(?:js\\/)?)?framework7(?:-((?:\\d+\\.)+\\d+))?(?:\\.custom)?(?:\\.min)?(?:-vue)?_?[\\w\\.]{0,29}\\.js\\;version:\\1",
       "(?:((?:\\d+\\.)+\\d+)\\/(?:js\\/)?)?framework7(?:-)?(?:\\.custom)?(?:\\.min)?(?:-vue)?_?[\\w\\.]{0,29}\\.js\\;version:\\1"
     ],
-    "website": "https://framework7.io/"
+    "website": "https://framework7.io"
   },
   "France Express": {
     "cats": [

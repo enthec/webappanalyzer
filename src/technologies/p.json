@@ -8751,21 +8751,6 @@
     "saas": true,
     "website": "https://publishrr.com"
   },
-  "PubLive": {
-    "cats": [
-      1
-    ],
-    "description": "PubLive is a headless CMS for online publishers.",
-    "dom": [
-      "link[href*='.thepublive.com/'], img[src*='.thepublive.com/']"
-    ],
-    "icon": "PubLive.svg",
-    "pricing": [
-      "poa"
-    ],
-    "saas": true,
-    "website": "https://thepublive.com"
-  },
   "Publive": {
     "cats": [
       1

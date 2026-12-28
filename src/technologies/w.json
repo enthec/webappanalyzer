@@ -1912,17 +1912,6 @@
     "oss": true,
     "website": "https://en.wikipedia.org/wiki/WebSocket"
   },
-  "Websocket": {
-    "cats": [
-      19
-    ],
-    "html": [
-      "<link[^>]+rel=[\"']web-socket[\"']",
-      "<(?:link|a)[^>]+href=[\"']wss?://"
-    ],
-    "icon": "websocket.png",
-    "website": "https://en.wikipedia.org/wiki/WebSocket"
-  },
   "WebSphere": {
     "cats": [
       22
