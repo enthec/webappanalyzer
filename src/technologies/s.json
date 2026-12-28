@@ -8465,6 +8465,17 @@
     ],
     "website": "https://www.digitalia.be/software/slimbox2"
   },
+  "SLiMS": {
+    "cats": [
+      50
+    ],
+    "description": "SLiMS (Senayan Library Management System) is an open-source library management system for cataloguing, circulation and online public access catalogues (OPAC).",
+    "icon": "SLiMS.png",
+    "meta": {
+      "generator": "^SLiMS\\s([\\d.]+).*\\;version:\\1"
+    },
+    "website": "https://slims.web.id"
+  },
   "Slingshot": {
     "cats": [
       10
