@@ -4948,6 +4948,30 @@
     "icon": "TornadoServer.png",
     "website": "https://tornadoweb.org"
   },
+  "TorobPay for WooCommerce": {
+    "cats": [
+      87
+    ],
+    "description": "TorobPay for WooCommerce is a WordPress plugin that lets stores accept TorobPay installment payments.",
+    "dom": [
+      "link[href*='/plugins/torobpay-for-woocommerce/']",
+      "link[href*='/plugins/torobpay-woocommerce-gateway/']",
+      "script[src*='/plugins/torobpay-for-woocommerce/']",
+      "script[src*='/plugins/torobpay-woocommerce-gateway/']",
+      "img[src*='/plugins/torobpay-for-woocommerce/assets/images/logo_favicon.svg']",
+      "img[src*='/plugins/torobpay-woocommerce-gateway/assets/images/logo_favicon.svg']"
+    ],
+    "icon": "TorobPay for WooCommerce.svg",
+    "oss": true,
+    "requires": [
+      "WooCommerce"
+    ],
+    "scriptSrc": [
+      "/plugins/torobpay-for-woocommerce/",
+      "/plugins/torobpay-woocommerce-gateway/"
+    ],
+    "website": "https://torobpay.com/"
+  },
   "Tossdown": {
     "cats": [
       6
