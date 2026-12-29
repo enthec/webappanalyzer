@@ -4206,6 +4206,29 @@
     ],
     "website": "https://timma.no"
   },
+  "TinaCMS": {
+    "cats": [
+      1
+    ],
+    "description": "TinaCMS is an open-source, Git-backed headless CMS with visual editing.",
+    "dom": {
+      "[data-tina-field]": {
+        "exists": ""
+      },
+      "img[src*='assets.tina.io'],img[srcset*='assets.tina.io']": {
+        "attributes": {
+          "src": "assets\\.tina\\.io/",
+          "srcset": "assets\\.tina\\.io/"
+        }
+      }
+    },
+    "icon": "TinaCMS.svg",
+    "meta": {
+      "generator": "^TinaCMS(?:\\s([\\d.]+))?\\;version:\\1"
+    },
+    "oss": true,
+    "website": "https://tina.io"
+  },
   "TINT": {
     "cats": [
       32
