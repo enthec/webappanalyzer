@@ -4223,9 +4223,6 @@
       }
     },
     "icon": "TinaCMS.svg",
-    "meta": {
-      "generator": "^TinaCMS(?:\\s([\\d.]+))?\\;version:\\1"
-    },
     "oss": true,
     "website": "https://tina.io"
   },
