@@ -4569,4 +4569,11 @@
     ],
     "website": "https://www.lytics.com"
   }
+  "LuBlog": {
+  "description": "A LuBlog Server",
+  "headers": {
+    "Server": "LuBlog"
+  },
+  "website": "https://github.com/whereteto/lu-blog"
+}
 }
