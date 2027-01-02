@@ -2348,6 +2348,31 @@
     },
     "website": "https://www.nostra.ai/"
   },
+  "NoStyle CSS": {
+    "cats": [
+      66
+    ],
+    "css": [
+      "--ns-framework:\\s*[\"']nostyle-css[\"']"
+    ],
+    "description": "NoStyle CSS is a lightweight, utility-first CSS framework with zero JavaScript.",
+    "dom": {
+      "link[href*='nostyle']": {
+        "attributes": {
+          "href": "nostyle(?:\\.treeshake)?\\.css"
+        }
+      }
+    },
+    "icon": "NoStyleCSS.svg",
+    "js": {
+      "__NOSTYLE_CSS__.version": "^(.+)$\\;version:\\1"
+    },
+    "meta": {
+      "css-framework": "NoStyle CSS(?:\\s+v?([\\d.]+))?\\;version:\\1"
+    },
+    "oss": true,
+    "website": "https://fvrvz.github.io/nostyle-css"
+  },
   "Noticeable": {
     "cats": [
       85
