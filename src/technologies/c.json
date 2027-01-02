@@ -1904,6 +1904,23 @@
     ],
     "website": "https://cdnjs.com"
   },
+  "CDNTR": {
+    "cats": [
+      31
+    ],
+    "description": "CDNTR is a content delivery network (CDN) operated from Türkiye.",
+    "headers": {
+      "X-Mt-Name": "^[a-z0-9]{12,}$",
+      "X-Proxy-Cache-MT": ""
+    },
+    "icon": "CDNTR.svg",
+    "pricing": [
+      "low",
+      "recurring"
+    ],
+    "saas": true,
+    "website": "https://cdn.com.tr"
+  },
   "Cecil": {
     "cats": [
       57
